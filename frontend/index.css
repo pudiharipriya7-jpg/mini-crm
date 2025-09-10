@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; padding: 0; margin: 0; }
+input, select, button { padding: 6px; margin: 6px 4px; }
+button { cursor: pointer; }
+a { text-decoration: none; color: inherit; }
